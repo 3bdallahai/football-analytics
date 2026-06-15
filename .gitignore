@@ -1,0 +1,42 @@
+# ============================================================
+# .gitignore — Football Analytics Platform
+# ============================================================
+
+# NEVER commit these — they contain real credentials
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Airflow
+airflow/logs/
+airflow/plugins/
+
+# Raw data — often too large for Git; use Git LFS or just document the path
+# data/raw/
+# If your data is small enough for Git, comment the line above
+
+# dbt
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/settings.json
+.vscode/*.code-workspace
+
+# Grafana
+grafana/data/

@@ -1,0 +1,109 @@
+log_transform_target: true
+
+artifacts:
+  gk_pipeline: ml/artifacts/gk_val_pipeline.joblib
+  outfield_pipeline: ml/artifacts/outfield_val_pipeline.joblib
+
+  df_pipeline: ml/artifacts/df_pipeline.joblib
+  mf_pipeline: ml/artifacts/mf_pipeline.joblib
+  fw_pipeline: ml/artifacts/fw_pipeline.joblib
+
+
+# =========================
+# FEATURES - GK
+# =========================
+gk_numeric_features:
+  - age
+  - age_curve
+  - club_strength_index
+  - league_strength_index
+  - country_strength_index
+  
+
+gk_categorical_features:
+  - preferred_foot
+  - national_team
+
+
+# =========================
+# FEATURES - DF
+# =========================
+df_numeric_features:
+  - age
+  - age_curve
+  - tackles_won
+  - interceptions
+  - club_strength_index
+  - league_strength_index
+  - country_strength_index
+  
+
+df_categorical_features:
+  - preferred_foot
+  - national_team
+
+
+# =========================
+# FEATURES - MF
+# =========================
+mf_numeric_features:
+  - age
+  - age_curve
+  - assists_per_90
+  - club_strength_index
+  - league_strength_index
+  - country_strength_index
+  
+
+mf_categorical_features:
+  - preferred_foot
+  - national_team
+
+
+# =========================
+# FEATURES - FW
+# =========================
+fw_numeric_features:
+  - age
+  - age_curve
+  - goals_per_90
+  - shots_per_90
+  - club_strength_index
+  - league_strength_index
+  - country_strength_index
+  
+
+fw_categorical_features:
+  - preferred_foot
+  - national_team
+
+
+# =========================
+# OUTFIELD (fallback if needed)
+# =========================
+outfield_numeric_features:
+  - age
+  - age_curve
+  - club_strength_index
+  - league_strength_index
+  - country_strength_index
+
+outfield_categorical_features:
+  - preferred_foot
+  - national_team
+
+log_transform_target: true
+
+random_forest:
+  n_estimators: 300
+  max_depth: 12
+  min_samples_leaf: 2
+  random_state: 42
+
+xgboost:
+  n_estimators: 500
+  max_depth: 6
+  learning_rate: 0.05
+  subsample: 0.8
+  colsample_bytree: 0.8
+  random_state: 42

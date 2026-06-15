@@ -1,0 +1,114 @@
+[0m02:03:39.532542 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000184345DFD50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001843457D810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000184345DFAD0>]}
+
+
+============================== 02:03:39.537495 | 32890970-050a-4451-a282-a358f8e5a422 ==============================
+[0m02:03:39.537495 [info ] [MainThread]: Running with dbt=1.11.11
+[0m02:03:39.538493 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Abdallah\\.dbt', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m02:03:39.572538 [info ] [MainThread]: dbt version: 1.11.11
+[0m02:03:39.573494 [info ] [MainThread]: python version: 3.11.3
+[0m02:03:39.574493 [info ] [MainThread]: python path: D:\Iti\graduation project\football-analytics\venv\Scripts\python.exe
+[0m02:03:39.575515 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m02:03:41.132251 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m02:03:41.133251 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m02:03:41.134206 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m02:03:41.211250 [info ] [MainThread]: Using profiles dir at C:\Users\Abdallah\.dbt
+[0m02:03:41.212201 [info ] [MainThread]: Using profiles.yml file at C:\Users\Abdallah\.dbt\profiles.yml
+[0m02:03:41.213203 [info ] [MainThread]: Using dbt_project.yml file at D:\Iti\graduation project\football-analytics\dbt_project.yml
+[0m02:03:41.215300 [info ] [MainThread]: adapter type: snowflake
+[0m02:03:41.216201 [info ] [MainThread]: adapter version: 1.11.5
+[0m02:03:41.217203 [info ] [MainThread]: Configuration:
+[0m02:03:41.218203 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m02:03:41.219205 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m02:03:41.220204 [info ] [MainThread]: Required dependencies:
+[0m02:03:41.221203 [debug] [MainThread]: Executing "git --help"
+[0m02:03:41.229233 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m02:03:41.230203 [info ] [MainThread]: Connection:
+[0m02:03:41.231201 [info ] [MainThread]:   account: AARRXZT-VXB87449
+[0m02:03:41.232202 [info ] [MainThread]:   user: ABDALLAHASHRAF
+[0m02:03:41.232202 [info ] [MainThread]:   database: PITCHIQ_SILVER
+[0m02:03:41.233252 [info ] [MainThread]:   warehouse: PITCHIQ_WH
+[0m02:03:41.234202 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m02:03:41.235204 [info ] [MainThread]:   schema: TRANSFORMED
+[0m02:03:41.236202 [info ] [MainThread]:   authenticator: None
+[0m02:03:41.237215 [info ] [MainThread]:   oauth_client_id: None
+[0m02:03:41.238249 [info ] [MainThread]:   query_tag: None
+[0m02:03:41.239204 [info ] [MainThread]:   client_session_keep_alive: False
+[0m02:03:41.240203 [info ] [MainThread]:   host: None
+[0m02:03:41.241204 [info ] [MainThread]:   port: None
+[0m02:03:41.242204 [info ] [MainThread]:   proxy_host: None
+[0m02:03:41.244225 [info ] [MainThread]:   proxy_port: None
+[0m02:03:41.245202 [info ] [MainThread]:   protocol: None
+[0m02:03:41.246204 [info ] [MainThread]:   connect_retries: 1
+[0m02:03:41.246204 [info ] [MainThread]:   connect_timeout: None
+[0m02:03:41.247207 [info ] [MainThread]:   retry_on_database_errors: False
+[0m02:03:41.248233 [info ] [MainThread]:   retry_all: False
+[0m02:03:41.249202 [info ] [MainThread]:   insecure_mode: False
+[0m02:03:41.249202 [info ] [MainThread]:   reuse_connections: True
+[0m02:03:41.250245 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m02:03:41.251202 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m02:03:41.252205 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m02:03:42.070494 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m02:03:42.203720 [debug] [MainThread]: Using snowflake connection "debug"
+[0m02:03:42.204670 [debug] [MainThread]: On debug: select 1 as id
+[0m02:03:42.204670 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m02:03:43.724262 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.519 seconds
+[0m02:03:43.727237 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m02:03:43.728193 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m02:03:43.728193 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\Iti\graduation project\football-analytics\dbt_project.yml> not found
+
+[0m02:03:43.729236 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m02:03:43.730239 [debug] [MainThread]: Command `dbt debug` failed at 02:03:43.730239 after 4.29 seconds
+[0m02:03:43.731241 [debug] [MainThread]: Connection 'debug' was left open.
+[0m02:03:43.732192 [debug] [MainThread]: On debug: Close
+[0m02:03:44.211857 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001843457D010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001843457D6D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001844462E790>]}
+[0m02:03:44.211857 [debug] [MainThread]: Flushing usage events
+[0m02:03:44.903114 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:48:20.949871 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A1C506B10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A1C1AFC90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A1C443FD0>]}
+
+
+============================== 19:48:20.995594 | 2c1320fd-0182-4446-8f7d-8718ed46fdcf ==============================
+[0m19:48:20.995594 [info ] [MainThread]: Running with dbt=1.11.11
+[0m19:48:20.996604 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Abdallah\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select gold', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m19:48:20.997601 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Iti\graduation project\football-analytics\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m19:48:20.999608 [debug] [MainThread]: Command `dbt run` failed at 19:48:20.999608 after 0.17 seconds
+[0m19:48:21.000607 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A1C506710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A1C452890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A1C1AFED0>]}
+[0m19:48:21.001608 [debug] [MainThread]: Flushing usage events
+[0m19:48:21.918665 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:59:38.345814 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B6480275D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B648027490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B6480271D0>]}
+
+
+============================== 00:59:38.399992 | 409ad425-2227-4ed8-926e-fd815efc2feb ==============================
+[0m00:59:38.399992 [info ] [MainThread]: Running with dbt=1.11.11
+[0m00:59:38.401003 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Abdallah\\.dbt', 'invocation_command': 'dbt run --select dim_players', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m00:59:38.402003 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Iti\graduation project\football-analytics\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m00:59:38.404000 [debug] [MainThread]: Command `dbt run` failed at 00:59:38.404000 after 0.16 seconds
+[0m00:59:38.404998 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B647DC26D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B64801F010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B64801CF10>]}
+[0m00:59:38.405999 [debug] [MainThread]: Flushing usage events
+[0m00:59:39.237078 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:47:53.425734 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013300057790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013300057FD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013300056B50>]}
+
+
+============================== 23:47:53.518599 | 39addd3d-9504-463e-ab36-a249ff06b567 ==============================
+[0m23:47:53.518599 [info ] [MainThread]: Running with dbt=1.11.11
+[0m23:47:53.521124 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Abdallah\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m23:47:53.522120 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Iti\graduation project\football-analytics\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m23:47:53.524117 [debug] [MainThread]: Command `dbt run` failed at 23:47:53.524117 after 0.26 seconds
+[0m23:47:53.524625 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013301111390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001337FD27390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013300057010>]}
+[0m23:47:53.525634 [debug] [MainThread]: Flushing usage events
+[0m23:47:54.206914 [debug] [MainThread]: An error was encountered while trying to flush usage events

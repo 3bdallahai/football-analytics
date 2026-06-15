@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: FOOTBALL_BRONZE
+    schema: RAW
+    tables:
+      - name: BRONZE_PLAYERS
+      - name: BRONZE_MARKET_VALUES
+
+  - name: snowflake_raw
+    database: ANALYTICS
+    schema: SILVER
+    tables:
+      - name: STG_PLAYER_SIMILARITY
+      - name: STG_MARKET_VALUE_PREDICTIONS
+ 
